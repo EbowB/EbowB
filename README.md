@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a Cloud & Infrastructure Engineer focused on building, automating, monitoring and securing scalable infrastructure and cloud environments.
+I'm a Cloud & DevOps Engineer focused on building, automating, monitoring and securing scalable infrastructure and cloud environments.
 
 My technical interests and hands-on experience span Python automation, AWS cloud services, Linux administration, Infrastructure as Code, container orchestration, CI/CD, and infrastructure security.
 
