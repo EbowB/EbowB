@@ -1,35 +1,77 @@
 ## Hi there 👋
 
-I'm a Cloud & DevOps Engineer focused on building, automating, monitoring and securing scalable infrastructure and cloud environments.
+# Cloud & Infrastructure Engineer
 
-My technical interests and hands-on experience span Python automation, AWS cloud services, Linux administration, Infrastructure as Code, container orchestration, CI/CD, and infrastructure security.
+I build, automate, deploy, and support cloud infrastructure with a focus on reliability, security, and operational efficiency.
 
-I enjoy turning operational challenges into automated, repeatable solutions. My projects demonstrate practical implementation of cloud infrastructure, Python-based automation, secure AWS integrations, infrastructure deployment, and continuous delivery.
+My hands-on work spans AWS cloud engineering, Infrastructure as Code, Python automation, Kubernetes, CI/CD, Linux administration, configuration management, and infrastructure monitoring.
 
-# Technical Focus
+I enjoy solving practical engineering challenges and developing automated, scalable, and maintainable infrastructure solutions.
 
-Cloud: AWS, Azure, EC2, S3, IAM, Systems Manager
+## Technical Skills
 
-Programming & Automation: Python, Boto3, Bash, PowerShell
+- **Cloud Platforms:** AWS, Azure
+- **Infrastructure as Code:** Terraform, Ansible
+- **Programming & Scripting:** Python, Boto3, Bash, PowerShell
+- **Containers & Orchestration:** Docker, Kubernetes, Amazon EKS, Helm
+- **CI/CD & Automation:** GitHub Actions, ArgoCD
+- **Monitoring & Observability:** Datadog, Prometheus, Grafana, Splunk
+- **Operating Systems:** Linux & Windows Server
+- **Cloud & Infrastructure Security:** IAM, least privilege, access controls, infrastructure hardening
 
-Infrastructure as Code: Terraform, Ansible
+## Featured Projects
 
-Containers & Orchestration: Docker, Kubernetes, Helm
+### 1. Python AWS Linux Log Archival & CI/CD Automation
 
-CI/CD & GitOps: GitHub Actions, ArgoCD
+**Python | AWS | Boto3 | S3 | EC2 | IAM | Systems Manager | GitHub Actions | OIDC**
 
-Linux & Infrastructure: Ubuntu, Linux administration, infrastructure operations
+Built a Python-based Linux log archival solution that automates log compression and secure archival to Amazon S3. Implemented CI/CD deployment using GitHub Actions, AWS OIDC authentication, versioned deployment packages, and AWS Systems Manager.
 
-Monitoring & Observability: Splunk, Grafana, Prometheus
+[View Repository](https://github.com/EbowB/python-aws-log-management-automation)
 
-Security: IAM, least privilege, cloud security, compliance and infrastructure hardening
+### 2. AWS EKS CI/CD Pipeline with GitHub Actions and Helm
 
-# Featured Project
+**AWS | Kubernetes | Amazon EKS | GitHub Actions | Helm**
 
-Currently showcasing a Python-based AWS Linux Log Archival & CI/CD Automation project, integrating Python, Boto3, Amazon S3, EC2, IAM, AWS Systems Manager, GitHub Actions, and OIDC authentication.
+Implemented a Kubernetes deployment pipeline integrating GitHub Actions and Helm with Amazon EKS, demonstrating container orchestration and automated application delivery.
 
-The project demonstrates automated log compression and archival, secure cloud access, automated testing, deployment packaging, and release-based EC2 deployments.
+[View Repository](https://github.com/EbowB/AWS-EKS-CICD-Pipeline-with-GitHub-Actions-and-Helm)
 
-I'm interested in opportunities across Cloud Engineering, DevOps Engineering, Infrastructure Engineering, and Platform Engineering where I can contribute to building secure, automated, and reliable technology environments.
+### 3. Multi-Tier Web Application Deployment & Monitoring
+
+**AWS | Datadog | Slack | Linux | Monitoring**
+
+Deployed and monitored a multi-tier web application using AWS infrastructure, Datadog monitoring, and Slack notifications, demonstrating cloud deployment and operational visibility.
+
+[View Repository](https://github.com/EbowB/Deploying-and-Monitoring-a-Multi-Tier-Web-Application-with-AWS-Datadog-and-Slack)
+
+### 4. AWS Infrastructure & Database Migration
+
+**AWS | Terraform | EC2 | VPC | Linux | MySQL**
+
+Provisioned a two-tier AWS infrastructure environment and implemented a database migration workflow, demonstrating Infrastructure as Code, cloud networking, Linux administration, and database integration.
+
+[View Repository](https://github.com/EbowB/aws-infrastructure-database-migration)
+
+### 5. Ansible Nginx Webserver Automation
+
+**Ansible | Linux | Nginx | Configuration Management**
+
+Automated Nginx webserver configuration and deployment using Ansible, demonstrating infrastructure automation and repeatable server configuration management.
+
+[View Repository](https://github.com/EbowB/Ansible_Nginx-webserver-automation)
+
+## Professional Interests
+
+- Cloud & Infrastructure Engineering
+- DevOps & Platform Engineering
+- Kubernetes & Container Orchestration
+- Infrastructure Automation
+- Cloud Security & Infrastructure Operations
+- Monitoring & Observability
+
+---
+
+*Building practical solutions. Automating infrastructure. Engineering reliable cloud environments.*
 
 ## Let's connect and build something meaningful.
