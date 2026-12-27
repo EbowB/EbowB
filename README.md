@@ -6,7 +6,7 @@ My technical interests and hands-on experience span Python automation, AWS cloud
 
 I enjoy turning operational challenges into automated, repeatable solutions. My projects demonstrate practical implementation of cloud infrastructure, Python-based automation, secure AWS integrations, infrastructure deployment, and continuous delivery.
 
-Technical Focus
+# Technical Focus
 
 Cloud: AWS, Azure, EC2, S3, IAM, Systems Manager
 
@@ -24,7 +24,7 @@ Monitoring & Observability: Splunk, Grafana, Prometheus
 
 Security: IAM, least privilege, cloud security, compliance and infrastructure hardening
 
-Featured Project
+# Featured Project
 
 Currently showcasing a Python-based AWS Linux Log Archival & CI/CD Automation project, integrating Python, Boto3, Amazon S3, EC2, IAM, AWS Systems Manager, GitHub Actions, and OIDC authentication.
 
