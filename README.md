@@ -31,7 +31,7 @@ Built a Python-based Linux log archival solution that automates log compression 
 
 ### 2. AWS EKS CI/CD Pipeline with GitHub Actions and Helm
 
-**AWS | Kubernetes | Amazon EKS | GitHub Actions | Helm**
+**AWS | Docker | Kubernetes | Amazon EKS | GitHub Actions | Helm**
 
 Implemented a Kubernetes deployment pipeline integrating GitHub Actions and Helm with Amazon EKS, demonstrating container orchestration and automated application delivery.
 
