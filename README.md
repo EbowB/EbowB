@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Cloud & Infrastructure Engineer
+# Cloud & DevOps Engineer
 
 I build, automate, deploy, and support cloud infrastructure with a focus on reliability, security, and operational efficiency.
 
